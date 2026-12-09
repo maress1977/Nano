@@ -4,6 +4,7 @@ Material de estudio reorganizado de la diplomatura (Comisión B, abril a septiem
 
 ## Contenido
 
+- [`zeetrex-docs/`](zeetrex-docs/README.md): repositorio de documentación de Zeetrex, separado por temática y espejado en Google Drive.
 - [`apuntes/`](apuntes/README.md): un apunte por clase, agrupado por módulo, armado a partir de la grabación, las láminas y los notebooks de cada clase.
 
 ## Cómo se arma un apunte
