@@ -29,6 +29,7 @@ Toda la documentación de Zeetrex, organizada por temática. La misma estructura
 | Zeetrex · Estructura organizacional y descripciones de puestos | Organización y personas | Borrador v1, a validar | [Google Doc](https://docs.google.com/document/d/1-3JxnpCRWEfbvP187TADD3R4IqVHZmfgVq6hyWQMMVo/edit) | [puestos.md](02-organizacion-y-personas/puestos.md) |
 | Zeetrex · OKR 2027 por posición | Organización y personas | Borrador v1, a validar | [Google Doc](https://docs.google.com/document/d/1WAmfh_TOFiuSvaZ71CbsnECu2X6Vp3LsQQtbx4PC_PE/edit) | [okr-2027.md](02-organizacion-y-personas/okr-2027.md) |
 | Zeetrex · Economía del Conocimiento · Guía para recuperar inversión | Legal y societario | Borrador v1, a validar con contador | [Google Doc](https://docs.google.com/document/d/1B7E2ZL8PwR7LMNFK3DOSJhzEvvsrt6kM-vIQEmLqtxs/edit) | [economia-del-conocimiento.md](06-legal-y-societario/economia-del-conocimiento.md) |
+| Zeetrex · Calidad y seguridad · Plan de implementación ISO 9001 e ISO/IEC 27001 | Operación y control | Borrador v1, a validar con la dirección | [Google Doc](https://docs.google.com/document/d/19vyNQkRWgHiSYUvGzhKoU9sBP7zi7OqX6ikhf3Fatt0/edit) | [plan-iso-9001-27001.md](03-operacion-y-control/plan-iso-9001-27001.md) |
 
 ## Cómo sumar documentos
 
