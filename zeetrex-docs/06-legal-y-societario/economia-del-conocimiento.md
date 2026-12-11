@@ -105,17 +105,27 @@ Para el requisito 2 alcanza con cumplir **capacitación o I+D**.
 - **Cupo:** sujeto al **cupo fiscal** que fija la Ley de Presupuesto cada año. El cupo 2024 se agotó y los certificados pendientes empezaron a emitirse en enero 2025. No hay retroactividad.
 - **Tasa de verificación:** la ley permite hasta 4% de los beneficios; la página oficial menciona 2% mensual sobre el bono y 2% anual sobre el ahorro de Ganancias; la Res. 67/2025 la fijó en 0% hasta 31/12/2025. **Confirmar el valor 2026.**
 
-**Ejemplo ilustrativo** (supuestos a reemplazar con datos reales del modelo financiero):
+**Ejemplo dimensionado para Zeetrex: 50 personas con sueldo bruto promedio de $3.500.000 por mes**
 
-| Concepto | Valor |
-| :-- | --: |
-| Personas en desarrollo de producto | 20 |
-| Masa salarial bruta mensual | $50.000.000 |
-| Contribuciones patronales mensuales (supuesto 24%) | $12.000.000 |
-| Bono mensual (70%) | **$8.400.000** |
-| Bono anual | **$100.800.000** |
+| Concepto | Escenario base (18%) | Escenario alto (24%) |
+| :-- | --: | --: |
+| Personas en total | 50 | 50 |
+| Personas afectadas a actividad promovida (supuesto 90%) | 45 | 45 |
+| Masa salarial bruta mensual total | $175.000.000 | $175.000.000 |
+| Masa salarial bruta mensual afectada | $157.500.000 | $157.500.000 |
+| Contribuciones patronales mensuales sobre personal afectado | $28.350.000 | $37.800.000 |
+| **Bono mensual (70%)** | **$19.845.000** | **$26.460.000** |
+| **Bono anual (13 sueldos, incluye aguinaldo)** | **$257.985.000** | **$343.980.000** |
 
-Con esa nómina, el bono cubre aproximadamente lo que Zeetrex pagaría de IVA en el año si su IVA mensual a pagar está en torno a esa cifra. Si el IVA a pagar es menor, el exceso queda como saldo a usar en los 24 (+12) meses.
+Supuestos del ejemplo:
+
+- **90% del equipo afectado** a actividades promovidas (45 de 50). Las 5 personas restantes son administración, finanzas o comercial puro, que en general no generan bono. Si administración se prorratea o todo el equipo trabaja en producto, el bono sube.
+- **Alícuota de contribuciones.** Escenario base: 18% (contribuciones con destino a la seguridad social de una MiPyME de servicios, sin obra social). Escenario alto: 24% (si la base del bono incluyera la obra social, o si Zeetrex tributa la alícuota general de 20,4%). Qué conceptos entran en la base del bono lo tiene que confirmar el contador con el F.931 real.
+- No se descuenta la detracción del mínimo no imponible ni la reducción que pueda traer la Ley de Modernización Laboral. Ambas achican la base.
+- Todo el personal es preexistente (70%). Cada contratación nueva de los grupos del art. 9 sube su parte al 80%.
+- Sueldos constantes en pesos. Con inflación, el bono crece en pesos en la misma proporción que la nómina.
+
+**¿Se puede usar todo el bono?** Sí, en este escenario. Con un costo laboral de aprox. $2.821 millones al año (sueldos más 24% de cargas, 13 meses) y suponiendo que ese costo representa el 60% de la facturación, Zeetrex facturaría unos $4.700 millones al año en el mercado local. El débito de IVA (21%) rondaría los $987 millones anuales. Como una empresa de software tiene poco crédito fiscal de IVA, el IVA a pagar alcanza de sobra para aplicar el bono anual de $258 a $344 millones. Si Zeetrex exportara la mayor parte (exportaciones sin IVA), el bono se usaría contra Ganancias en proporción a las exportaciones o se acumularía, y convendría evaluar la transferencia.
 
 ### 4.2 Reducción del Impuesto a las Ganancias (art. 10)
 
@@ -123,7 +133,19 @@ Con esa nómina, el bono cubre aproximadamente lo que Zeetrex pagaría de IVA en
 - Se aplica desde el ejercicio fiscal que comienza después de la aprobación de la inscripción.
 - Sobre el ahorro de Ganancias se calcula el **aporte al FONPEC** (art. 18), que se informa por TAD con el trámite "Pago de Aporte FONPEC", adjuntando la DDJJ de Ganancias (nuevo CBU según Res. 501/2026).
 
-**Ejemplo ilustrativo:** si el impuesto a las Ganancias determinado de la actividad promovida es $60.000.000 y Zeetrex es pequeña empresa, paga $24.000.000 (ahorro de $36.000.000, menos la tasa y el aporte que correspondan).
+**Ejemplo dimensionado (mismos supuestos):**
+
+| Concepto | Valor anual |
+| :-- | --: |
+| Facturación estimada (costo laboral = 60% de la facturación) | $4.700.000.000 |
+| Resultado antes de impuestos (margen supuesto 15%) | $705.000.000 |
+| Impuesto a las Ganancias determinado (escala 25% / 30% / 35%, tramos aproximados) | aprox. $206.000.000 |
+| **Ahorro si Zeetrex es mediana (40%)** | **aprox. $83.000.000** |
+| Ahorro si Zeetrex es pequeña (60%) | aprox. $124.000.000 |
+
+Con 50 personas, Zeetrex probablemente califique como **mediana empresa (tramo 1)** en servicios. El tope de personal para pequeña empresa en servicios es más bajo, aunque la categoría MiPyME se define también por ventas: hay que verlo en el certificado MiPyME. Los tramos de la escala de Ganancias se actualizan cada año, por lo que el impuesto es una aproximación.
+
+**Total anual estimado del régimen en este escenario:** bono de $258 a $344 millones más ahorro de Ganancias de aprox. $83 millones. Son **unos $340 a $430 millones por año**, alrededor del 7% al 9% de la facturación estimada, antes de la tasa de verificación y el aporte al FONPEC.
 
 ### 4.3 IVA: no retención ni percepción para exportadores (art. 11)
 
