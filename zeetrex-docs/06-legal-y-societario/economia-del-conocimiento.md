@@ -1,8 +1,8 @@
 # Zeetrex · Régimen de Economía del Conocimiento · Guía para recuperar inversión · 2026-12
 
-> **Aviso importante.** Este documento es una guía de trabajo armada con fuentes oficiales y públicas disponibles al 11/12/2026. **No reemplaza el asesoramiento de un contador público ni de un abogado.** Los porcentajes, tasas y cupos cambian por resolución; antes de presentar cualquier trámite o proyectar beneficios en el modelo financiero, validarlos con el estudio contable de Zeetrex y con el texto vigente en el Boletín Oficial.
+> **Aviso importante.** Este documento es una guía de trabajo armada con fuentes oficiales y públicas disponibles al 14/12/2026. **No reemplaza el asesoramiento de un contador público ni de un abogado.** Los porcentajes, tasas y cupos cambian por resolución; antes de presentar cualquier trámite o proyectar beneficios en el modelo financiero, validarlos con el estudio contable de Zeetrex y con el texto vigente en el Boletín Oficial.
 
-**Estado:** Borrador v1, a validar con contador.
+**Estado:** Borrador v2 (cronograma con inicio en marzo 2027), a validar con contador.
 **Sección del repositorio:** 06 Legal y societario (impacta también en 01 Finanzas e inversores).
 
 ---
@@ -16,13 +16,15 @@ Lo que Zeetrex puede recuperar, ordenado por impacto típico en una empresa de s
 | # | Vía | Qué recupera | Magnitud orientativa |
 | :-- | :-- | :-- | :-- |
 | 1 | **Bono de crédito fiscal** (art. 8 y 9) | Hasta **70%** de las contribuciones patronales del personal afectado a actividades promovidas (**80%** por nuevas contrataciones de ciertos grupos) | Es el beneficio más grande: se genera todos los meses sobre la nómina de desarrollo |
-| 2 | **Reducción de Ganancias** (art. 10) | **60%** del impuesto sobre la actividad promovida si Zeetrex es micro o pequeña; 40% mediana; 20% grande | Relevante desde que Zeetrex tenga ganancia imponible |
+| 2 | **Reducción de Ganancias** (art. 10) | **60%** del impuesto sobre la actividad promovida si Zeetrex es micro o pequeña; 40% mediana; 20% grande | Relevante desde que Zeetrex tenga ganancia imponible. **Entiendo que ya las tienen** |
 | 3 | **Sin retenciones ni percepciones de IVA** (art. 11) | Evita acumular saldo a favor de IVA si exporta | Mejora de caja |
-| 4 | **Deducción de impuestos análogos del exterior** (art. 12) | Retenciones sufridas en el exterior por ventas de fuente argentina se deducen como gasto | Relevante si vende a clientes de otros países |
+| 4 | **Deducción de impuestos análogos del exterior** (art. 12) | Retenciones sufridas en el exterior por ventas de fuente argentina se deducen como gasto | Relevante si vende a clientes de otros países. **Entiendo que existe una proyección para vender en el exterior** |
 | 5 | **Estabilidad fiscal** (art. 7) | Los beneficios se mantienen mientras se cumpla | Previsibilidad para inversores |
 | 6 | **Financiamiento complementario** (Agencia I+D+i, FONPEC) | Aportes no reembolsables o créditos para el desarrollo del producto | Por convocatoria, no automático |
 
 **Punto clave de timing:** desde la Resolución 67/2025, los bonos se reconocen **desde el mes siguiente a la notificación de la aprobación, sin retroactividad**. Cada mes que Zeetrex demora la inscripción es un mes de contribuciones patronales que no se recupera. Por eso la recomendación es **iniciar la inscripción cuanto antes**.
+
+**Cronograma propuesto (inicio en marzo de 2027):** presentación por TAD el 15 de abril de 2027, aprobación estimada en agosto de 2027, primer bono en septiembre de 2027 y Zeetrex apta para su primera ronda semilla desde diciembre de 2027. El detalle y el diagrama de Gantt están en la sección 8.
 
 ---
 
@@ -34,7 +36,7 @@ Lo que Zeetrex puede recuperar, ordenado por impacto típico en una empresa de s
 | Ley 27.570 (B.O. 26/10/2020) | Modificó la 27.506: requisitos por tamaño, bono 70/80%, Ganancias escalonada | Vigente |
 | [Decreto 1034/2020](https://www.argentina.gob.ar/normativa/nacional/decreto-1034-2020-345431) | Reglamentación de la ley | Vigente |
 | Decreto 679/2022 (B.O. 11/10/2022) | Modificó arts. 8, 15, 18 y 19 (transferencia del bono para exportadores, sanciones, FONPEC) | Última modificación del texto de la ley |
-| [Resolución 268/2022](https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-268-2022-376758/texto) | Normas operativas: inscripción, cumplimiento anual, revalidación, capacitación, MiPyME | Es la "biblia" operativa del trámite |
+| [Resolución 268/2022](https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-268-2022-376758/texto) | Normas operativas: inscripción, cumplimiento anual, revalidación, capacitación, MiPyME | **Es la "biblia" operativa del trámite** |
 | [Resolución 67/2025](https://www.argentina.gob.ar/normativa/nacional/norma-412530/texto) (B.O. 08/05/2025) | Bonos se emiten mensualmente desde la aprobación, sin retroactividad; tasa de verificación 0% hasta 31/12/2025; plazo de 10 días hábiles para aceptar informe técnico | Vigente. **Confirmar con el contador el valor de la tasa para 2026**, la página oficial no lo aclara |
 | Resolución 273/2026 SICyPyME (B.O. 07/08/2026) | Delega en la **Subsecretaría de Industria y Economía del Conocimiento (SSIyEC)** aprobar o rechazar inscripciones, verificar cumplimiento, aplicar sanciones | Vigente. No cambia requisitos ni beneficios, cambia quién resuelve |
 | [Resolución 8/2026](https://www.argentina.gob.ar/normativa/nacional/norma-425190/texto) (B.O. 27/04/2026) | Crea el **Programa KIT 4.0** financiado con FONPEC | Oportunidad comercial: Zeetrex puede ser **proveedor** (ver sección 4.6) |
@@ -50,16 +52,16 @@ Autoridad de aplicación: Ministerio de Economía, Secretaría de Industria, Com
 
 ### 3.1 Requisitos de base (art. 4, apartado I)
 
-- Ser **persona jurídica** constituida en Argentina (SA, SRL, SAS). Las personas humanas y monotributistas no califican.
-- Estar **al día** con obligaciones fiscales, previsionales, laborales y gremiales.
-- Que la **actividad principal** sea promovida. Para Zeetrex: *software y servicios informáticos*, que incluye desarrollo de productos, SaaS, software embebido y servicios en la nube.
-- CUIT activo, **clave fiscal nivel 3** en ARCA y acceso a TAD vinculado.
+- Ser **persona jurídica** constituida en Argentina (SA, SRL, SAS). Las personas humanas y monotributistas no califican. **Entiendo que esto está más que cumplido**
+- Estar **al día** con obligaciones fiscales, previsionales, laborales y gremiales. **Sin conocimiento. entiendo que deben estar**
+- Que la **actividad principal** sea promovida. Para Zeetrex: *software y servicios informáticos*, que incluye desarrollo de productos, SaaS, software embebido y servicios en la nube. **Se cumple**
+- CUIT activo, **clave fiscal nivel 3** en ARCA y acceso a TAD vinculado. **Entiendo que se cumple**
 
 ### 3.2 Requisito de facturación (art. 4, apartado II)
 
 - Al menos **70% de la facturación del último año** debe venir de actividades promovidas.
 - Si todavía no factura, puede acreditar un **desarrollo intensivo** de la actividad.
-- **Autodesarrollo no cuenta** (art. 5): el software que Zeetrex desarrolla para uso propio o para empresas vinculadas no suma como facturación promovida. Las ventas a terceros del producto, licencias, SaaS y servicios de desarrollo sí.
+- **Autodesarrollo no cuenta** (art. 5): el software que Zeetrex desarrolla para uso propio o para empresas vinculadas no suma como facturación promovida. **Las ventas a terceros del producto, licencias, SaaS y servicios de desarrollo sí.**
 - Si los códigos de actividad (CLAE) de ARCA no son unívocos, se presenta la DDJJ de facturación sin CLAE unívoco (Anexo XVII).
 
 ### 3.3 Requisitos adicionales: cumplir 2 de 3
@@ -73,7 +75,7 @@ Autoridad de aplicación: Ministerio de Economía, Secretaría de Industria, Com
 
 Para el requisito 2 alcanza con cumplir **capacitación o I+D**.
 
-**Excepción para micro empresas jóvenes (art. 6):** si Zeetrex es micro empresa con **menos de 3 años** de antigüedad o sin facturación, solo tiene que acreditar que realiza la actividad promovida. Al cumplir 4 años o dejar de ser micro, debe cumplir los 2 de 3.
+**Excepción para micro empresas jóvenes (art. 6):** si Zeetrex es micro empresa con **menos de 3 años** de antigüedad o sin facturación, solo tiene que acreditar que realiza la actividad promovida. **Al cumplir 4 años o dejar de ser micro, debe cumplir los 2 de 3 (es el caso Zeetrex)**.
 
 **Sin certificado MiPyME vigente**, la empresa se considera **grande** (Res. 268/2022, art. 6), con porcentajes más altos y beneficio de Ganancias de solo 20%. Tramitar o renovar el certificado MiPyME en ARCA es el primer paso.
 
@@ -81,7 +83,7 @@ Para el requisito 2 alcanza con cumplir **capacitación o I+D**.
 
 - **I+D (casi seguro):** desarrollar y mejorar el propio producto es I+D. Con 2% de la facturación invertido en I+D documentado, el requisito se cumple con holgura en cualquier empresa de producto. Hay que **separar contablemente** esos gastos (centro de costos "I+D producto") y vincularlos a las horas del equipo, usando la planilla de control de horas ya armada en el proyecto (sección 03).
 - **Calidad (recomendado):** iniciar un **plan de mejora continua** con un consultor o una certificación ISO 9001 / ISO 27001. Además de cumplir el requisito, ISO 27001 suma mucho en la due diligence de inversores y en ventas enterprise. Alcanza con acreditar el **inicio** del plan.
-- **Exportaciones (si aplica):** si Zeetrex ya factura a clientes del exterior, es el requisito más fácil de documentar y además habilita el uso del bono contra Ganancias y su transferencia.
+- **Exportaciones (para cuando vendan al exterior):** para cuando Zeetrex facture a clientes del exterior, es el requisito más fácil de documentar y además habilita el uso del bono contra Ganancias y su transferencia.
 
 ### 3.5 Obligaciones para mantener el beneficio
 
@@ -105,7 +107,7 @@ Para el requisito 2 alcanza con cumplir **capacitación o I+D**.
 - **Cupo:** sujeto al **cupo fiscal** que fija la Ley de Presupuesto cada año. El cupo 2024 se agotó y los certificados pendientes empezaron a emitirse en enero 2025. No hay retroactividad.
 - **Tasa de verificación:** la ley permite hasta 4% de los beneficios; la página oficial menciona 2% mensual sobre el bono y 2% anual sobre el ahorro de Ganancias; la Res. 67/2025 la fijó en 0% hasta 31/12/2025. **Confirmar el valor 2026.**
 
-**Ejemplo dimensionado para Zeetrex: 50 personas con sueldo bruto promedio de $3.500.000 por mes**
+**Ejemplo dimensionado para Zeetrex: 50 personas con sueldo bruto promedio de $3.500.000 por mes (esto lo calcule a ojo en base a lo que mencionó Daniel en el asado del sábado)**
 
 | Concepto | Escenario base (18%) | Escenario alto (24%) |
 | :-- | --: | --: |
@@ -130,7 +132,7 @@ Supuestos del ejemplo:
 ### 4.2 Reducción del Impuesto a las Ganancias (art. 10)
 
 - Reducción sobre el **impuesto determinado** por la actividad promovida: **60%** micro y pequeña, **40%** mediana, **20%** grande.
-- Se aplica desde el ejercicio fiscal que comienza después de la aprobación de la inscripción.
+- Se aplica desde el ejercicio fiscal que comienza después de la aprobación de la inscripción. Con aprobación en agosto de 2027 y cierre de ejercicio en diciembre, aplica desde el ejercicio 2028 (se declara en mayo de 2029; puede adelantarse pidiendo reducción de anticipos).
 - Sobre el ahorro de Ganancias se calcula el **aporte al FONPEC** (art. 18), que se informa por TAD con el trámite "Pago de Aporte FONPEC", adjuntando la DDJJ de Ganancias (nuevo CBU según Res. 501/2026).
 
 **Ejemplo dimensionado (mismos supuestos):**
@@ -163,9 +165,9 @@ Mientras se cumplan los requisitos y revalidaciones, los beneficios no pueden re
 
 | Vía | Qué es | Estado 2026 | Compatibilidad |
 | :-- | :-- | :-- | :-- |
-| **Agencia I+D+i, línea STARTUP** | Para startups tecnológicas con menos de 7 años: hasta USD 150.000 no reembolsables (TRL 3-4); hasta USD 250.000 (TRL 5-6, 80% financiado) y USD 500.000 (TRL 7-9, 70% financiado) reembolsables a 10 años con 3 de gracia | Ventanilla abierta desde 02/01/2026 por TAD, con registro previo en el Registro de Potenciales Beneficiarios. Verificar vigencia actual | Compatible en principio. Los gastos financiados con ANR no deberían computarse dos veces como I+D propio |
+| **Agencia I+D+i, línea STARTUP** | Para startups tecnológicas con menos de 7 años: hasta USD 150.000 no reembolsables (TRL 3-4); hasta USD 250.000 (TRL 5-6, 80% financiado) y USD 500.000 (TRL 7-9, 70% financiado) reembolsables a 10 años con 3 de gracia | Ventanilla abierta desde 02/01/2026 por TAD, con registro previo en el Registro de Potenciales Beneficiarios. Verificar vigencia actual. Ojo: Zeetrex tiene unos 10 años según su web y esta línea exige menos de 7, por lo que no calificaría | Compatible en principio. Los gastos financiados con ANR no deberían computarse dos veces como I+D propio |
 | **FONTAR (ANR, créditos, crédito fiscal Ley 23.877)** | Instrumentos históricos de la Agencia para innovación en empresas | Convocatorias intermitentes; no se verificó una convocatoria abierta a dic-2026 | Consultar |
-| **Programa KIT 4.0 (FONPEC)** | Zeetrex podría ser **proveedor** de KITs de transformación digital para PyMEs industriales (COM-02 CRM, COM-03 IA comercial, etc.). El beneficio (hasta 50% del KIT) se acredita en la cuenta ARCA del **proveedor** | Vigente (Res. 8/2026, Disp. 106/2026). Requiere ser MiPyME del régimen con 6 meses o más | Requiere estar inscripta en Economía del Conocimiento: es un motivo más para inscribirse |
+| **Programa KIT 4.0 (FONPEC)** | Zeetrex podría ser **proveedor** de KITs de transformación digital para PyMEs industriales (COM-02 CRM, COM-03 IA comercial, etc.). El beneficio (hasta 50% del KIT) se acredita en la cuenta ARCA del **proveedor** | Vigente (Res. 8/2026, Disp. 106/2026). Requiere ser MiPyME del régimen con 6 meses o más | Requiere estar inscripta en Economía del Conocimiento: **es un motivo más para inscribirse** |
 | **Tratamiento del software desarrollado** | Contablemente, el desarrollo del producto puede activarse como intangible y amortizarse (normas contables argentinas / NIC 38) o imputarse a resultados. Impositivamente, el tratamiento puede diferir | Definir criterio con el contador | Activar mejora el patrimonio y el EBITDA que ven los inversores; imputar a gasto adelanta la deducción en Ganancias |
 | **Programas provinciales y de CABA** | Algunas jurisdicciones adhieren con beneficios en Ingresos Brutos y Sellos | Según domicilio de Zeetrex | Consultar |
 
@@ -175,28 +177,28 @@ Mientras se cumplan los requisitos y revalidaciones, los beneficios no pueden re
 
 > Tiempo de preparación estimado: 3 a 6 semanas, según cuán ordenada esté la documentación. El plazo de evaluación del organismo no está garantizado por norma y suele llevar meses; por eso conviene presentar lo antes posible.
 
-**Paso 0. Diagnóstico interno (semana 1)**
+**Paso 0. Diagnóstico interno (semana 1: 1 al 5 de marzo de 2027)**
 1. Confirmar forma jurídica, CUIT activo y que no haya deudas en ARCA, ANSES ni con el sindicato (si aplica).
 2. Calcular el % de facturación promovida de los últimos 12 meses (meta: 70% o más).
 3. Definir el tamaño de empresa y los 2 de 3 requisitos que se van a acreditar (sección 3.4).
 4. Identificar al personal afectado a actividades promovidas y su masa salarial.
 
-**Paso 1. Certificado MiPyME (semana 1)**
+**Paso 1. Certificado MiPyME (semanas 1 y 2: 1 al 12 de marzo de 2027)**
 - Tramitarlo o renovarlo en ARCA (Registro de Empresas MiPyMES). Sin él, Zeetrex se considera grande.
 
-**Paso 2. Accesos (semana 1)**
+**Paso 2. Accesos (semanas 1 y 2: 1 al 12 de marzo de 2027)**
 - Clave fiscal nivel 3 del representante legal.
 - Adherir el servicio **TAD** en ARCA.
 - Si quien hace el trámite no es el representante legal, cargar el **apoderamiento** en TAD ([instructivo](https://www.argentina.gob.ar/jefatura/innovacion-publica/administrativa/tramites-a-distancia/apoderamiento-tad)).
 
-**Paso 3. Formulario 1278 en ARCA (semana 2)**
+**Paso 3. Formulario 1278 en ARCA (semana 2: 8 al 12 de marzo de 2027)**
 - Completar el **F.1278** (inscripción al Régimen de Promoción de la Economía del Conocimiento) desde el servicio de ARCA.
 
-**Paso 4. Preparar la documentación (semanas 2 a 4)**
+**Paso 4. Preparar la documentación (semanas 2 a 6: 8 de marzo al 9 de abril de 2027)**
 - Ver la lista completa en la sección 6. Las DDJJ son planillas Excel oficiales que se descargan desde el trámite.
 - Pedir al contador la **certificación contable** de facturación, I+D, capacitación y exportaciones, con legalización del Consejo Profesional (CPCE) de la jurisdicción.
 
-**Paso 5. Iniciar el trámite en TAD (semana 4)**
+**Paso 5. Iniciar el trámite en TAD (semana 7: 12 al 16 de abril de 2027, objetivo 15 de abril)**
 1. Ingresar a [TAD, trámite de inscripción](https://tramitesadistancia.gob.ar/tramitesadistancia/detalle-tipo?id=5124) con CUIT y clave fiscal nivel 3.
 2. Validar los datos actuando en representación de Zeetrex.
 3. Descargar las DDJJ desde "Detalles del trámite", completarlas y adjuntarlas.
@@ -204,11 +206,11 @@ Mientras se cumplan los requisitos y revalidaciones, los beneficios no pueden re
 5. Seleccionar **Confirmar trámite** y guardar el número de expediente y el comprobante.
 - Manual oficial: [Manual de uso TAD, solicitud de inscripción](https://www.argentina.gob.ar/sites/default/files/2021/03/manual_de_uso_tad_solicitud_de_inscripcion_empresas_ec.pdf).
 
-**Paso 6. Seguimiento (meses 2 a 6, aproximado)**
+**Paso 6. Seguimiento (mediados de abril a agosto de 2027, estimado)**
 - Revisar TAD semanalmente: el organismo puede pedir **subsanaciones** con plazo corto.
 - Al recibir la resolución de aprobación, se publica en el Boletín Oficial y Zeetrex pasa al Registro Nacional de Beneficiarios.
 
-**Paso 7. Después de aprobada**
+**Paso 7. Después de aprobada (aprobación estimada en agosto de 2027, primer bono en septiembre de 2027)**
 - Los bonos se emiten **mensualmente** desde el mes siguiente a la notificación, en base al F.931.
 - Aplicar los bonos en ARCA contra IVA u otros impuestos.
 - Pagar la tasa de verificación y el aporte FONPEC que correspondan, dentro de los 15 días hábiles.
@@ -246,10 +248,10 @@ Basada en el "[Detalle de la documentación relacionada](https://www.argentina.g
 | :-- | :-- | :-- |
 | Arancel de inscripción | Sin arancel conocido | El trámite TAD no tiene costo |
 | Tasa de verificación y control | Hasta 4% de los beneficios (ley); 2% según página oficial; 0% hasta 31/12/2025 (Res. 67/2025) | **Confirmar valor 2026** |
-| Aporte al FONPEC | Sobre el beneficio de Ganancias, según art. 18 y Res. 268/2022 art. 76 (modif. Res. 501/2026) | Confirmar % con el contador |
+| Aporte al FONPEC | Sobre el beneficio de Ganancias, según art. 18 y Res. 268/2022 art. 76 (modif. Res. 501/2026) | **Confirmar % con el contador** |
 | Honorarios de contador | Variable | Certificación contable + legalización CPCE + armado de DDJJ |
 | Plan de calidad / ISO | Variable | Plan de mejora continua es más barato que certificar ISO |
-| Costo interno | 40 a 80 horas de administración, RR. HH. y CTO | Estimación propia |
+| Costo interno | 40 a 80 horas de administración, RR. HH. y CTO | **Estimación propia** |
 
 | Hito | Plazo |
 | :-- | :-- |
@@ -270,15 +272,47 @@ Basada en el "[Detalle de la documentación relacionada](https://www.argentina.g
 
 | # | Acción | Responsable sugerido | Cuándo |
 | :-- | :-- | :-- | :-- |
-| 1 | Validar este documento con el estudio contable y confirmar tasa 2026, aporte FONPEC e impacto de la Ley de Modernización Laboral | CFO / CEO | Diciembre 2026 |
-| 2 | Obtener o renovar el certificado MiPyME | Administración | Diciembre 2026 |
-| 3 | Crear centro de costos "I+D producto" e imputar horas del equipo desde la planilla de control de horas | CFO + CTO | Enero 2027 |
-| 4 | Contratar consultor para iniciar plan de mejora continua (o ISO 9001 / 27001) | COO / CTO | Enero 2027 |
-| 5 | Armar la carpeta con los 13 documentos de la sección 6 | Administración + contador | Enero 2027 |
-| 6 | Presentar la inscripción por TAD | Representante legal | Febrero 2027 |
-| 7 | Incorporar el bono y la reducción de Ganancias al modelo financiero como escenario "con régimen" | CFO | Al aprobarse |
-| 8 | Evaluar Agencia I+D+i STARTUP y ser proveedor KIT 4.0 | CEO / Comercial | Primer semestre 2027 |
-| 9 | Agenda de cumplimiento anual y revalidación bienal | CFO | Permanente |
+| 1 | Validar este documento con el estudio contable y confirmar tasa 2026, aporte FONPEC e impacto de la Ley de Modernización Laboral | CFO / CEO | 1 al 5 de marzo de 2027 |
+| 2 | Obtener o renovar el certificado MiPyME | Administración | 1 al 12 de marzo de 2027 |
+| 3 | Crear centro de costos "I+D producto" e imputar horas del equipo desde la planilla de control de horas | CFO + CTO | Marzo de 2027 |
+| 4 | Contratar consultor para iniciar plan de mejora continua (o ISO 9001 / 27001) | COO / CTO | 8 de marzo al 2 de abril de 2027 |
+| 5 | Armar la carpeta con los 13 documentos de la sección 6 | Administración + contador | 8 de marzo al 9 de abril de 2027 |
+| 6 | Presentar la inscripción por TAD | Representante legal | 15 de abril de 2027 |
+| 7 | Incorporar el bono y la reducción de Ganancias al modelo financiero como escenario "con régimen" | CFO | Al aprobarse (agosto a septiembre de 2027) |
+| 8 | Evaluar otras líneas de la Agencia I+D+i (STARTUP exige menos de 7 años) y postularse como proveedor KIT 4.0 (requiere 6 meses en el régimen) | CEO / Comercial | Segundo semestre de 2027 (KIT 4.0 desde marzo de 2028) |
+| 9 | Agenda de cumplimiento anual y revalidación bienal | CFO | Permanente (cumplimiento anual en agosto de 2028, revalidación en agosto de 2029) |
+
+
+### Cronograma e hitos con inicio en marzo de 2027
+
+El diagrama de Gantt con estas fechas está en la carpeta de Drive: [Gantt del cronograma](https://drive.google.com/file/d/1qMq2LUwXoLlEQabkv8HWqgwny6_Q1dqQ/view) (imagen). Las fechas de evaluación y aprobación son estimadas, porque la norma no fija un plazo para que el organismo resuelva.
+
+![Gantt del cronograma con inicio en marzo 2027](gantt-economia-del-conocimiento.png)
+
+| Hito | Fecha estimada |
+| :-- | :-- |
+| Inicio del trabajo y validación con el contador | 1 de marzo de 2027 |
+| Certificado MiPyME, accesos TAD y F.1278 listos | 12 de marzo de 2027 |
+| Constancia de inicio del plan de mejora continua | 2 de abril de 2027 |
+| Certificación contable legalizada y carpeta completa | 9 de abril de 2027 |
+| Presentación de la inscripción por TAD | 15 de abril de 2027 |
+| Aprobación de la inscripción | Agosto de 2027 (rango julio a octubre) |
+| Primer bono de crédito fiscal (beneficio económico) | Septiembre de 2027 |
+| Zeetrex apta para su primera ronda semilla | Diciembre de 2027 |
+| Ventana para levantar la ronda semilla | Diciembre de 2027 a marzo de 2028 |
+| Inicio de la reducción de Ganancias | Ejercicio 2028 (DDJJ en mayo de 2029) |
+| Habilitada como proveedor KIT 4.0 | Marzo de 2028 |
+| Primer cumplimiento anual | Agosto de 2028 |
+| Revalidación bienal | Agosto de 2029 |
+| Fin del régimen | 31 de diciembre de 2029 |
+
+**Certificaciones ISO:** tomando el plan de ISO 9001 e ISO/IEC 27001 del proyecto y corriéndolo dos meses para arrancar en marzo de 2027, la ISO 9001 se implementa entre marzo y noviembre de 2027 (operación con registros desde junio, auditoría interna en agosto, etapa 1 en octubre) y se certifica en diciembre de 2027, a tiempo para la ronda semilla. La ISO/IEC 27001 arranca en agosto de 2027, aprueba la Declaración de Aplicabilidad en noviembre de 2027 y se certifica en agosto de 2028. Para la inscripción en el régimen alcanza con la constancia de inicio del plan de mejora continua (2 de abril de 2027); el certificado ISO 9001 se informa después, en el cumplimiento anual.
+
+**Cuándo empieza a recuperar dinero Zeetrex:** el primer bono de crédito fiscal llegaría en **septiembre de 2027**, el mes siguiente a la aprobación estimada, y se aplica contra el IVA de ese período. La reducción de Ganancias rige desde el ejercicio 2028. Entre septiembre de 2027 y el fin del régimen (31/12/2029) hay unos 28 meses de beneficio: con los supuestos de la sección 4 son entre $770 y $975 millones acumulados en pesos de hoy (bono de $605 a $807 millones más aprox. $166 millones de Ganancias por dos ejercicios). Cada mes de demora en presentar resigna entre $20 y $26 millones de bono.
+
+**Cuándo estaría Zeetrex apta para su primera ronda semilla:** **desde diciembre de 2027.** Para ese momento tendría la inscripción aprobada, tres meses de bonos aplicados y visibles en el cierre contable, el plan de mejora continua en marcha y el modelo financiero con el escenario "con régimen" validado. Con eso, el data room muestra un beneficio fiscal concreto y la estabilidad del art. 7. La ventana razonable para levantar la ronda es de diciembre de 2027 a marzo de 2028. Si hiciera falta salir antes, desde mayo de 2027 se puede mostrar el expediente en trámite como mejora esperada, aunque el inversor la va a descontar hasta que esté aprobada.
+
+**Horizonte del régimen:** la ley vence el 31/12/2029. Si no se prorroga, quien invierta en la ronda semilla va a ver unos dos años de beneficio, por lo que conviene presentar el escenario sin prórroga como base.
 
 ---
 
